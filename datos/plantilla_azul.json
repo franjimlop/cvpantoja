@@ -5,11 +5,6 @@
     "entrenador": "Carlos",
     "jugadoras": [
         {
-            "dorsal": 1,
-            "nombre": "Diego",
-            "posicion": "Líbero"
-        },
-        {
             "dorsal": 2,
             "nombre": "Andrea",
             "posicion": "Colocadora"
@@ -50,6 +45,11 @@
             "posicion": "Central"
         },
         {
+            "dorsal": 15,
+            "nombre": "Nerea",
+            "posicion": "Opuesta"
+        },
+        {
             "dorsal": 17,
             "nombre": "Ramón",
             "posicion": "Central"
@@ -58,11 +58,6 @@
             "dorsal": 23,
             "nombre": "Fran",
             "posicion": "Central"
-        },
-        {
-            "dorsal": null,
-            "nombre": "Nerea",
-            "posicion": "Receptora"
         }
     ]
 }

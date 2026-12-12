@@ -262,32 +262,63 @@
                     "lugar": "P.M. PANTOJA",
                     "equipo_local": "LA RESISTENCIA",
                     "equipo_visitante": "PANTOJA ORO",
-                    "resultado_final": null,
-                    "sets": []
+                    "resultado_final": {
+                        "local": 3,
+                        "visitante": 0
+                    },
+                    "sets": [
+                        {"set": 1, "local": 25, "visitante": 19},
+                        {"set": 2, "local": 26, "visitante": 24},
+                        {"set": 3, "local": 25, "visitante": 20}
+                    ]
                 },
                 {
                     "fecha": "17:00 12/12/2026",
                     "lugar": "P.M. PANTOJA",
                     "equipo_local": "C.V. YELES A",
                     "equipo_visitante": "TORREJÓN DE LA CALZADA",
-                    "resultado_final": null,
-                    "sets": []
+                    "resultado_final": {
+                        "local": 3,
+                        "visitante": 1
+                    },
+                    "sets": [
+                        {"set": 1, "local": 25, "visitante": 0},
+                        {"set": 2, "local": 25, "visitante": 0},
+                        {"set": 3, "local": 0, "visitante": 25},
+                        {"set": 4, "local": 25, "visitante": 0}
+                    ]
                 },
                 {
                     "fecha": "19:00 12/12/2026",
                     "lugar": "P.M. PANTOJA",
                     "equipo_local": "C.V. YELES B",
                     "equipo_visitante": "VOLEYTECH BARGAS",
-                    "resultado_final": null,
-                    "sets": []
+                    "resultado_final": {
+                        "local": 3,
+                        "visitante": 1
+                    },
+                    "sets": [
+                        {"set": 1, "local": 25, "visitante": 0},
+                        {"set": 2, "local": 25, "visitante": 0},
+                        {"set": 3, "local": 0, "visitante": 25},
+                        {"set": 4, "local": 25, "visitante": 0}
+                    ]
                 },
                 {
                     "fecha": "19:00 12/12/2026",
                     "lugar": "P.M. PANTOJA",
                     "equipo_local": "VALDEVOLEY",
                     "equipo_visitante": "PANTOJA AZUL",
-                    "resultado_final": null,
-                    "sets": []
+                    "resultado_final": {
+                        "local": 1,
+                        "visitante": 3
+                    },
+                    "sets": [
+                        {"set": 1, "local": 25, "visitante": 16},
+                        {"set": 2, "local": 25, "visitante": 17},
+                        {"set": 3, "local": 23, "visitante": 25},
+                        {"set": 4, "local": 25, "visitante": 13}
+                    ]
                 },
                 {
                     "fecha": "18:00 12/12/2026",
