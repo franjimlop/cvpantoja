@@ -183,8 +183,16 @@
                     "lugar": "P.M. TORREJÓN DE LA CALZADA",
                     "equipo_local": "TORREJÓN DE LA CALZADA",
                     "equipo_visitante": "SAN MARTÍN DE LA VEGA",
-                    "resultado_final": null,
-                    "sets": []
+                    "resultado_final": {
+                        "local": 1,
+                        "visitante": 3
+                    },
+                    "sets": [
+                        {"set": 1, "local": 23, "visitante": 25},
+                        {"set": 2, "local": 22, "visitante": 25},
+                        {"set": 3, "local": 25, "visitante": 22},
+                        {"set": 4, "local": 23, "visitante": 25}
+                    ]
                 },
                 {
                     "fecha": "17:00 21/11/2026",
@@ -282,10 +290,10 @@
                         "visitante": 1
                     },
                     "sets": [
-                        {"set": 1, "local": 25, "visitante": 0},
-                        {"set": 2, "local": 25, "visitante": 0},
-                        {"set": 3, "local": 0, "visitante": 25},
-                        {"set": 4, "local": 25, "visitante": 0}
+                        {"set": 1, "local": 25, "visitante": 22},
+                        {"set": 2, "local": 21, "visitante": 25},
+                        {"set": 3, "local": 25, "visitante": 23},
+                        {"set": 4, "local": 25, "visitante": 20}
                     ]
                 },
                 {
@@ -298,10 +306,10 @@
                         "visitante": 1
                     },
                     "sets": [
-                        {"set": 1, "local": 25, "visitante": 0},
-                        {"set": 2, "local": 25, "visitante": 0},
-                        {"set": 3, "local": 0, "visitante": 25},
-                        {"set": 4, "local": 25, "visitante": 0}
+                        {"set": 1, "local": 25, "visitante": 23},
+                        {"set": 2, "local": 25, "visitante": 22},
+                        {"set": 3, "local": 16, "visitante": 25},
+                        {"set": 4, "local": 25, "visitante": 20}
                     ]
                 },
                 {
@@ -314,10 +322,10 @@
                         "visitante": 3
                     },
                     "sets": [
-                        {"set": 1, "local": 25, "visitante": 16},
-                        {"set": 2, "local": 25, "visitante": 17},
-                        {"set": 3, "local": 23, "visitante": 25},
-                        {"set": 4, "local": 25, "visitante": 13}
+                        {"set": 1, "local": 16, "visitante": 25},
+                        {"set": 2, "local": 17, "visitante": 25},
+                        {"set": 3, "local": 25, "visitante": 23},
+                        {"set": 4, "local": 13, "visitante": 25}
                     ]
                 },
                 {
@@ -325,8 +333,16 @@
                     "lugar": "SAN MARTIN DE LA VEGA",
                     "equipo_local": "SAN MARTÍN DE LA VEGA",
                     "equipo_visitante": "C.V. PARLA",
-                    "resultado_final": null,
-                    "sets": []
+                    "resultado_final": {
+                        "local": 3,
+                        "visitante": 1
+                    },
+                    "sets": [
+                        {"set": 1, "local": 25, "visitante": 18},
+                        {"set": 2, "local": 25, "visitante": 20},
+                        {"set": 3, "local": 19, "visitante": 25},
+                        {"set": 4, "local": 25, "visitante": 16}
+                    ]
                 }
             ],
             "descansa": [
